@@ -1,5 +1,9 @@
 ## 0.4.0
 
+## 0.4.1 — 2026-12-19
+
+- Updated website, support, and privacy-policy links to aircodum.ai.
+
 - Patch the transitive brace-expansion dependency to address its CPU denial-of-service advisory.
 
 - Add opt-in Rust input, capture, resize, fingerprinting, and JPEG/PNG encoding through the shared Rusty Robot bridge.

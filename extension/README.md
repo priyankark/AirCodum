@@ -1,5 +1,7 @@
 ## Scan to connect
 
+[Website](https://aircodum.ai) · [Support](https://aircodum.ai/#support) · [Privacy policy](https://aircodum.ai/privacy-policy)
+
 With AirCodum mobile 2.4.2 or later, choose **Local Wi-Fi / Ethernet** for devices on the same network, or **Tailscale** for remote access and open **Connection → QR code → Show QR code**. Tap **Scan QR to connect** on Android or iOS. The scan fills host, port, transport and pairing key and connects. Use **Enter manually** for host, port, connection method, and **Copy pairing key**.
 
 **Keep Mac awake** prevents idle sleep while the server is running. It does not override macOS lid-close sleep. For supported closed-display use, connect power, an external display, and a keyboard and mouse. The mobile app retries when the desktop becomes reachable again.
@@ -132,7 +134,7 @@ Type commands in the chat input to control VS Code. For example:
 - `type Hello, World!`: Types the text in your editor
 - `go to line 42`: Moves the cursor to line 42
 - `search TODO`: Searches for "TODO" in the current file
-- 800+ commands supported (list available at [aircodum.com](https://www.aircodum.com) ).
+- 800+ commands supported (list available at [aircodum.ai](https://aircodum.ai) ).
 - Request new commands by raising an Issue right here.
 
 ### Capturing Screenshots
