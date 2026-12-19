@@ -130,5 +130,9 @@
   "author": "priyankark",
   "optionalDependencies": {
     "@hurdlegroup/robotjs": "^0.12.2"
+  },
+  "homepage": "https://aircodum.ai",
+  "bugs": {
+    "url": "https://aircodum.ai/#support"
   }
 }

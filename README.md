@@ -1,5 +1,7 @@
 # AirCodum: Smartphone powered Remote Control for VS Code
 
+[Website](https://aircodum.ai) · [Support](https://aircodum.ai/#support) · [Privacy policy](https://aircodum.ai/privacy-policy)
+
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Installation](#installation)
@@ -125,7 +127,7 @@ Type commands in the chat input to control VS Code. For example:
 - `type Hello, World!`: Types the text in your editor
 - `go to line 42`: Moves the cursor to line 42
 - `search TODO`: Searches for "TODO" in the current file
-- 800+ commands supported (list available at [aircodum.com](https://www.aircodum.com) ).
+- 800+ commands supported (list available at [aircodum.ai](https://aircodum.ai) ).
 - Request new commands by raising an Issue right here.
 
 ### Capturing Screenshots
