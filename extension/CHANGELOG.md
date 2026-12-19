@@ -1,5 +1,9 @@
 ## 0.3.0
 
+## 0.3.1 — 2026-12-19
+
+- Updated website, support, and privacy-policy links to aircodum.ai.
+
 - Added named workspace connections, automatic available ports, remembered endpoints, and configurable connection ports for multiple VS Code windows.
 - Added optional workspace identity/name metadata to QR pairing and the authenticated handshake for the mobile 2.5.0 saved-computer switcher. Existing QR/manual, Local Wi-Fi, Tailscale, and TLS proxy methods remain available.
 - Isolated pairing credentials per workspace and listening port, with concurrent initialization protection and migration of the first upgraded workspace’s existing key on port 11040.
